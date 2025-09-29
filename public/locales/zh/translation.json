@@ -1,0 +1,430 @@
+{
+	"nav": {
+		"home": "首页",
+		"leaderboard": "排行榜",
+		"markets": "市场",
+		"compare": "对比",
+		"airdrop": "空投",
+		"profile": "个人资料"
+	},
+	"markets": {
+		"title": "市场",
+		"subtitle": "按 24 小时交易量浏览 Polymarket 开放市场",
+		"categoriesLabel": "市场类别",
+		"loadMore": "加载更多",
+		"error": "无法加载市场",
+		"categories": {
+			"all": "全部",
+			"hot": "热门",
+			"politics": "政治",
+			"sports": "体育",
+			"crypto": "加密货币",
+			"finance": "金融",
+			"geopolitics": "地缘政治",
+			"economy": "经济",
+			"tech": "科技"
+		}
+	},
+	"airdrop": {
+		"title": "空投检测",
+		"subtitle": "评估一个钱包在潜在 POLY 空投中的资格。",
+		"search": {
+			"title": "检测钱包"
+		},
+		"howItWorks": "评分构成",
+		"upTo": "最高 {{count}} 分",
+		"months_other": "{{count}} 个月",
+		"next": "下一档：{{target}}",
+		"maxed": "已达最高档",
+		"tiers": {
+			"high": {
+				"label": "机会很大",
+				"description": "该钱包几乎满足所有条件：交易量大、覆盖市场广、历史记录长。"
+			},
+			"medium": {
+				"label": "机会中等",
+				"description": "活跃度不错，但部分指标仍有提升空间。继续在更多市场交易。"
+			},
+			"low": {
+				"label": "机会较小",
+				"description": "有一定活动，但交易量和持续性低于空投通常奖励的水平。"
+			},
+			"unlikely": {
+				"label": "可能性低",
+				"description": "目前平台活动很少。定期交易是提升评分的最佳方式。"
+			}
+		},
+		"criteria": {
+			"volume": {
+				"title": "交易量",
+				"hint": "历史总交易量"
+			},
+			"markets": {
+				"title": "交易市场数",
+				"hint": "有交易的不同市场"
+			},
+			"accountAge": {
+				"title": "账户年龄",
+				"hint": "自首次交易以来的时间"
+			},
+			"recentVolume": {
+				"title": "近期活跃度",
+				"hint": "最近 30 天交易量"
+			},
+			"profit": {
+				"title": "盈利能力",
+				"hint": "历史已实现盈亏"
+			},
+			"rewards": {
+				"title": "流动性奖励",
+				"hint": "获得的奖励和做市返佣"
+			}
+		},
+		"disclaimer": "非官方估算。Polymarket 尚未宣布空投或其标准，此评分仅基于公开交易数据，不构成任何保证。",
+		"tweet": "我的 Polymarket 钱包在 PolyView 空投检查器中得分 {{score}}/100：{{tier}}。#polyview #polymarket",
+		"faq": {
+			"title": "空投常见问题",
+			"items": {
+				"official": {
+					"question": "这是 Polymarket 官方的空投检查器吗？",
+					"answer": "不是。PolyView 是独立项目，与 Polymarket 无关。评分基于公开交易数据估算，并不代表钱包一定会获得空投。"
+				},
+				"score": {
+					"question": "评分是如何计算的？",
+					"answer": "六项标准合计 100 分：交易量（25）、交易市场数（20）、近 30 天交易量（20）、账户年龄（15）、已实现利润（10）和流动性奖励（10）。每项标准分为若干档，钱包获得其达到的最高档对应的分数。"
+				},
+				"tiers": {
+					"question": "各个等级代表什么？",
+					"answer": "75 分及以上为高机会，45–74 为中等，15–44 为较低，低于 15 为不太可能。等级反映钱包的活跃程度与空投通常奖励的行为相比如何。"
+				},
+				"improve": {
+					"question": "钱包如何提高评分？",
+					"answer": "每张标准卡片都会显示下一个目标。在多个市场持续活跃比一笔大额交易更有分量。评分不是交易的理由：只承担你能承受的损失。"
+				},
+				"wallet": {
+					"question": "需要连接钱包吗？",
+					"answer": "不需要。按用户名搜索或粘贴任意地址即可。PolyView 只读取公开数据，从不要求连接钱包或签名。"
+				},
+				"scams": {
+					"question": "有人发给我领取 POLY 空投的链接，是真的吗？",
+					"answer": "在得到证实之前，请视其为诈骗。PolyView 从不要求连接钱包、签署交易或转账。请先通过 Polymarket 官方渠道核实任何领取链接。"
+				}
+			}
+		},
+		"ticket": {
+			"score": "评分",
+			"placeholder": "在上方搜索钱包，生成它的空投票：评分、等级及背后的数据。",
+			"download": "下载票券"
+		}
+	},
+	"common": {
+		"searchPlaceholder": "按名称或钱包搜索...",
+		"searchAriaLabel": "搜索 Polymarket 交易者",
+		"share": "分享",
+		"emptyData": "暂无数据",
+		"backToHome": "返回首页",
+		"language": "语言",
+		"searchResults": "搜索结果",
+		"toggleTheme": "切换主题",
+		"openXProfile": "打开 X 个人资料",
+		"developerOnX": "开发者的 X",
+		"openPolymarket": "打开 Polymarket",
+		"clear": "清除"
+	},
+	"home": {
+		"eyebrow": "预测市场情报",
+		"title": "发现 Polymarket 上最优秀的交易者",
+		"subtitle": "深入分析任意钱包地址，实时追踪盈亏、胜率和当前持仓。",
+		"charts": {
+			"volume": "Polymarket 总交易量",
+			"openInterest": "Polymarket 未平仓量",
+			"revenue": "Polymarket 收入"
+		},
+		"trendingMarkets": "热门市场",
+		"markets": {
+			"volume24h": "24小时交易量 {{amount}}"
+		},
+		"features": {
+			"walletAnalysis": {
+				"title": "钱包分析",
+				"description": "全面了解任意钱包在所有市场中的历史表现、已实现收益和当前未平仓头寸。"
+			},
+			"leaderboard": {
+				"title": "排行榜",
+				"description": "发现表现最出色的预测市场交易者。按时间、类别或总交易量筛选，找到值得关注的人。"
+			},
+			"edgeComparison": {
+				"title": "优势对比",
+				"description": "并排比较两个钱包，一眼看出谁在政治、体育或加密市场中的准确率更高。"
+			}
+		},
+		"faq": {
+			"title": "常见问题",
+			"items": {
+				"what": {
+					"question": "PolyView 是什么？",
+					"answer": "PolyView 是一个免费的 Polymarket 数据分析网站。它把公开的交易数据整理成易读的交易者资料、排行榜和并排对比。"
+				},
+				"free": {
+					"question": "免费吗？需要账户或钱包吗？",
+					"answer": "是的，完全免费。无需注册账户，PolyView 也从不要求你连接钱包。"
+				},
+				"find": {
+					"question": "如何查找交易者？",
+					"answer": "在搜索框中粘贴钱包地址或输入 Polymarket 用户名，然后从列表中选择交易者。你也可以从排行榜打开任意交易者。"
+				},
+				"winRate": {
+					"question": "胜率是如何计算的？",
+					"answer": "Polymarket 不公布胜率，因此 PolyView 根据已结算的仓位计算：盈利仓位 ÷（盈利仓位 + 亏损仓位）。未平仓仓位以及变动不足 1 美元的仓位不计入。"
+				},
+				"data": {
+					"question": "数据来自哪里？",
+					"answer": "交易者数据来自 Polymarket 的公开 API，交易量、未平仓量和收入等平台总数据来自 DefiLlama。所有数据均为公开且只读。"
+				},
+				"affiliation": {
+					"question": "PolyView 是 Polymarket 的一部分吗？",
+					"answer": "不是。PolyView 是一个独立项目，与 Polymarket 无关。PolyView 上的任何内容都不构成财务建议。"
+				}
+			}
+		}
+	},
+	"volume": {
+		"title": "总交易量",
+		"subtitle": "Polymarket 所有市场的每日交易量",
+		"chartLabel": "Polymarket 每日交易量走势",
+		"periodsLabel": "按时间段划分的交易量"
+	},
+	"openInterest": {
+		"title": "未平仓量",
+		"subtitle": "Polymarket 所有未平仓头寸的总价值",
+		"chartLabel": "Polymarket 未平仓量走势",
+		"byProduct": "按产品划分的未平仓量"
+	},
+	"revenue": {
+		"title": "收入",
+		"subtitle": "Polymarket 每日协议收入",
+		"chartLabel": "Polymarket 每日收入走势",
+		"periodsLabel": "按时间段划分的收入"
+	},
+	"chart": {
+		"change1d": "24小时",
+		"rangesLabel": "时间范围",
+		"ranges": {
+			"30d": "30天",
+			"90d": "90天",
+			"1y": "1年",
+			"all": "全部"
+		},
+		"source": "来源：DefiLlama",
+		"periods": {
+			"7d": "近 7 天",
+			"30d": "近 30 天",
+			"1y": "近一年",
+			"allTime": "历史累计"
+		}
+	},
+	"leaderboard": {
+		"title": "交易者排行榜",
+		"subtitle": "Polymarket 上最赚钱的交易者。可按时间、指标和类别筛选。",
+		"category": "类别",
+		"columns": {
+			"rank": "排名",
+			"username": "用户名",
+			"pnl": "盈亏",
+			"volume": "交易量"
+		},
+		"periods": {
+			"all": "全部",
+			"day": "日",
+			"week": "周",
+			"month": "月"
+		},
+		"boards": {
+			"pnl": "盈亏",
+			"volume": "交易量"
+		},
+		"categories": {
+			"overall": "综合",
+			"politics": "政治",
+			"sports": "体育",
+			"esports": "电竞",
+			"crypto": "加密货币",
+			"finance": "金融",
+			"culture": "文化",
+			"mentions": "提及",
+			"weather": "天气",
+			"economics": "经济",
+			"tech": "科技"
+		},
+		"periodsLabel": "时间范围",
+		"boardsLabel": "排名指标"
+	},
+	"profile": {
+		"title": "交易者资料",
+		"subtitle": "在一个页面查看任意 Polymarket 交易者的盈亏、持仓和动态。",
+		"notFound": "未找到该资料",
+		"seeOnPolymarket": "在 Polymarket 上查看资料",
+		"shareCard": "分享卡片",
+		"openPositions": "当前持仓",
+		"recentActivity": "最近动态",
+		"stats": {
+			"pnl": "已实现盈亏",
+			"totalVolume": "总交易量",
+			"portfolio": "持仓价值",
+			"rankVolume": "交易量排名",
+			"trades": "预测次数",
+			"bigWin": "最大盈利",
+			"winRate": "胜率"
+		},
+		"copyAddress": "复制地址",
+		"copied": "已复制！",
+		"verified": "已认证",
+		"joined": "加入于 {{date}}",
+		"rank": "交易量排名 #{{rank}}",
+		"views_other": "{{formatted}} 次浏览",
+		"tabsLabel": "交易者投资组合",
+		"pnl": {
+			"title": "盈亏",
+			"subtitle": "已实现与未实现盈亏走势",
+			"chartLabel": "交易者盈亏走势",
+			"tabs": {
+				"1d": "1天",
+				"1w": "1周",
+				"1m": "1月",
+				"all": "全部"
+			},
+			"ranges": {
+				"1d": "近一天",
+				"1w": "近一周",
+				"1m": "近一月",
+				"all": "历史累计"
+			},
+			"stats": {
+				"label": "所选时间段的盈亏概览",
+				"peak": "峰值",
+				"low": "最低",
+				"maxDrawdown": "最大回撤"
+			}
+		},
+		"positions": {
+			"empty": "暂无持仓",
+			"shares": "{{formatted}} 份"
+		},
+		"activity": {
+			"empty": "暂无近期活动",
+			"types": {
+				"buy": "买入",
+				"sell": "卖出",
+				"redeem": "赎回",
+				"split": "拆分",
+				"merge": "合并",
+				"reward": "奖励",
+				"conversion": "转换"
+			}
+		},
+		"search": {
+			"title": "查找交易者",
+			"subtitle": "粘贴钱包地址或按名称搜索以打开交易者资料。"
+		},
+		"winRecord": "{{wins}} 胜，{{losses}} 负",
+		"trading": {
+			"title": "交易活动",
+			"subtitle": "每日买入与卖出成交额",
+			"chartLabel": "该交易者每日买入与卖出成交额",
+			"buy": "买入",
+			"sell": "卖出",
+			"tabs": {
+				"1w": "1周",
+				"1m": "1月",
+				"3m": "3月"
+			},
+			"ranges": {
+				"1w": "过去一周成交",
+				"1m": "过去一个月成交",
+				"3m": "过去三个月成交"
+			},
+			"stats": {
+				"label": "所选时间范围的交易摘要",
+				"bought": "买入",
+				"sold": "卖出",
+				"net": "净现金流",
+				"trades": "交易次数"
+			},
+			"truncated": "基于此时间范围内最近的 {{count}} 笔交易。"
+		}
+	},
+	"compare": {
+		"title": "对比交易者",
+		"firstTraderPlaceholder": "第一位交易者：名称或钱包...",
+		"secondTraderPlaceholder": "第二位交易者：名称或钱包...",
+		"swapTraders": "交换交易者",
+		"topTraders": "顶尖交易者",
+		"pickTwoTraders": "选择两位交易者，逐项进行对比。",
+		"change": "更换",
+		"changeTrader": "更换 {{name}}",
+		"leads": "领先",
+		"headToHead": "正面对比",
+		"question": "谁是更好的交易者？",
+		"traderNotFound": "未找到交易者",
+		"metric": "指标",
+		"rows": {
+			"realizedPnl": "历史总盈亏",
+			"volume": "交易量",
+			"rankVolume": "排行榜排名",
+			"biggestWin": "最大单笔盈利",
+			"trades": "预测次数",
+			"winRate": "胜率"
+		}
+	},
+	"shareCard": {
+		"eyebrow": "生成卡片",
+		"title": "分享业绩",
+		"cardPreview": "卡片预览",
+		"headline": "{{username}} 在 Polymarket 上的交易量为 {{volume}}，胜率 {{winRate}}。",
+		"tweet": "我在 Polymarket 上的交易量为 {{volume}}，胜率 {{winRate}}！#polyview #polymarket",
+		"profitAndLoss": "盈亏",
+		"globalRankByVolume": "全球排名（按交易量）",
+		"topSector": "最佳板块",
+		"selectTheme": "选择主题",
+		"themes": {
+			"Brand": "品牌",
+			"Dark": "深色",
+			"Light": "浅色"
+		},
+		"exportCard": "导出卡片",
+		"exportError": "无法导出图片，请重试。",
+		"cardSettings": "卡片设置",
+		"download": "下载",
+		"preparing": "准备中…",
+		"headlineNoWinRate": "{{username}} 在 Polymarket 上交易了 {{volume}}。",
+		"tweetNoWinRate": "我在 Polymarket 上交易了 {{volume}}！#polyview #polymarket"
+	},
+	"notFound": {
+		"title": "页面未找到",
+		"description": "抱歉，您访问的页面不存在或已被移动。即使是最优秀的交易者也会偶尔错过信号。让我们回到首页吧。"
+	},
+	"news": {
+		"breakingNews": "Polymarket 突发新闻",
+		"loading": "正在加载突发新闻"
+	},
+	"footer": {
+		"copyright": "© {{year}} PolyView 独立项目。",
+		"notAffiliated": "与 Polymarket 无关联。",
+		"liveData": "实时数据来源：{{source}}",
+		"networkStatus": "网络状态：正常运行",
+		"terms": "服务条款"
+	},
+	"terms": {
+		"title": "服务条款",
+		"lastUpdated": "最后更新：{{date}}",
+		"englishOnly": "条款仅提供英文版本。"
+	},
+	"errors": {
+		"title": "出错了",
+		"description": "此页面无法加载。请重试，或返回首页。",
+		"appDescription": "PolyView 遇到意外错误。请重新加载页面以继续。",
+		"section": "此部分无法加载。",
+		"retry": "重试",
+		"reload": "重新加载页面"
+	}
+}

@@ -1,0 +1,18 @@
+assert_lefthook_installed: true
+
+pre-commit:
+ piped: true
+ jobs:
+  - name: linter
+    glob: '*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}'
+    run: pnpm exec oxlint --type-aware --deny-warnings {staged_files}
+    stage_fixed: true
+
+  - name: format
+    glob: '*.{js,jsx,mjs,cjs,ts,tsx,mts,cts,json,jsonc,md,yml,yaml,css,scss,html}'
+    run: pnpm exec prettier --write --ignore-unknown {staged_files}
+    stage_fixed: true
+
+  - name: test
+    glob: '*.{js,jsx,mjs,cjs,ts,tsx,mts,cts,json}'
+    run: pnpm exec vitest related --run --passWithNoTests {staged_files}

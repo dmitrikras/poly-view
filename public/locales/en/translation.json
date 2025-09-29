@@ -1,0 +1,432 @@
+{
+	"nav": {
+		"home": "Home",
+		"leaderboard": "Leaderboard",
+		"markets": "Markets",
+		"compare": "Compare",
+		"airdrop": "Airdrop",
+		"profile": "Profile"
+	},
+	"markets": {
+		"title": "Markets",
+		"subtitle": "Browse open Polymarket markets ranked by 24h volume",
+		"categoriesLabel": "Market categories",
+		"loadMore": "Load more",
+		"error": "Failed to load markets",
+		"categories": {
+			"all": "All",
+			"hot": "Hot",
+			"politics": "Politics",
+			"sports": "Sports",
+			"crypto": "Crypto",
+			"finance": "Finance",
+			"geopolitics": "Geopolitics",
+			"economy": "Economy",
+			"tech": "Tech"
+		}
+	},
+	"airdrop": {
+		"title": "Airdrop Checker",
+		"subtitle": "Estimate how well a wallet is positioned for a possible POLY airdrop.",
+		"search": {
+			"title": "Check a wallet"
+		},
+		"howItWorks": "What counts toward the score",
+		"upTo": "up to {{count}} pts",
+		"months_one": "{{count}} month",
+		"months_other": "{{count}} months",
+		"next": "Next tier at {{target}}",
+		"maxed": "Max tier reached",
+		"tiers": {
+			"high": {
+				"label": "High chance",
+				"description": "This wallet ticks almost every box: strong volume, broad market activity and a long track record."
+			},
+			"medium": {
+				"label": "Medium chance",
+				"description": "Solid activity, but a few criteria have room to grow. Keep trading across more markets."
+			},
+			"low": {
+				"label": "Low chance",
+				"description": "Some activity is there, but volume and consistency are below what airdrops usually reward."
+			},
+			"unlikely": {
+				"label": "Unlikely",
+				"description": "Very little on-platform activity so far. Trading regularly is the best way to improve."
+			}
+		},
+		"criteria": {
+			"volume": {
+				"title": "Trading volume",
+				"hint": "All-time traded volume"
+			},
+			"markets": {
+				"title": "Markets traded",
+				"hint": "Distinct markets with a trade"
+			},
+			"accountAge": {
+				"title": "Account age",
+				"hint": "Time since the first trade"
+			},
+			"recentVolume": {
+				"title": "Recent activity",
+				"hint": "Volume in the last 30 days"
+			},
+			"profit": {
+				"title": "Profitability",
+				"hint": "All-time realized PnL"
+			},
+			"rewards": {
+				"title": "Liquidity rewards",
+				"hint": "Rewards and maker rebates earned"
+			}
+		},
+		"disclaimer": "Unofficial estimate. Polymarket has not announced an airdrop or its criteria, so this score is based only on public trading stats and guarantees nothing.",
+		"tweet": "My Polymarket wallet scores {{score}}/100 on the PolyView airdrop checker: {{tier}}. #polyview #polymarket",
+		"faq": {
+			"title": "Airdrop questions",
+			"items": {
+				"official": {
+					"question": "Is this an official Polymarket airdrop checker?",
+					"answer": "No. PolyView is independent and not affiliated with Polymarket. The score is an estimate built from public trading stats and doesn't mean a wallet will receive anything."
+				},
+				"score": {
+					"question": "How is the score calculated?",
+					"answer": "Six criteria add up to 100 points: trading volume (25), markets traded (20), volume in the last 30 days (20), account age (15), realized profit (10) and liquidity rewards (10). Each criterion has tiers, and a wallet gets the points of the highest tier it reaches."
+				},
+				"tiers": {
+					"question": "What do the tiers mean?",
+					"answer": "75 and above is High chance, 45–74 Medium, 15–44 Low and below 15 Unlikely. They show how active a wallet looks compared with what airdrops usually reward."
+				},
+				"improve": {
+					"question": "How can a wallet raise its score?",
+					"answer": "Each criterion card shows the next target. Broad, regular activity across many markets counts more than one large trade. The score is not a reason to trade: only risk what you can afford to lose."
+				},
+				"wallet": {
+					"question": "Do I need to connect my wallet?",
+					"answer": "No. Search by username or paste any address. PolyView only reads public data and never asks for a connection or a signature."
+				},
+				"scams": {
+					"question": "Someone sent me a link to claim a POLY airdrop. Is it real?",
+					"answer": "Treat it as a scam until proven otherwise. PolyView never asks you to connect a wallet, sign a transaction or send funds. Check any claim link against Polymarket's official channels first."
+				}
+			}
+		},
+		"ticket": {
+			"score": "Score",
+			"placeholder": "Find a wallet above to fill in its airdrop ticket: score, tier and the stats behind them.",
+			"download": "Download ticket"
+		}
+	},
+	"common": {
+		"searchPlaceholder": "Search by name or wallet...",
+		"searchAriaLabel": "Search Polymarket trader",
+		"share": "Share",
+		"emptyData": "No data",
+		"backToHome": "Back to Home",
+		"language": "Language",
+		"searchResults": "Search results",
+		"toggleTheme": "Toggle theme",
+		"openXProfile": "Open X profile",
+		"developerOnX": "Developer on X",
+		"openPolymarket": "Open Polymarket",
+		"clear": "Clear"
+	},
+	"home": {
+		"eyebrow": "prediction market intelligence",
+		"title": "Unmask the best traders on Polymarket",
+		"subtitle": "Deep-dive into any wallet address to track PnL, win rates, and current positions in real-time.",
+		"charts": {
+			"volume": "Polymarket Total Volume",
+			"openInterest": "Polymarket Open Interest",
+			"revenue": "Polymarket Revenue"
+		},
+		"trendingMarkets": "Trending Markets",
+		"markets": {
+			"volume24h": "{{amount}} 24h vol."
+		},
+		"features": {
+			"walletAnalysis": {
+				"title": "Wallet Analysis",
+				"description": "Get a comprehensive breakdown of any wallet's historical performance, realized gains, and current open interest across all markets."
+			},
+			"leaderboard": {
+				"title": "Leaderboard",
+				"description": "Discover the top-performing prediction market traders. Filter by timeframe, category, or total volume to find who to follow."
+			},
+			"edgeComparison": {
+				"title": "Edge Comparison",
+				"description": "Compare two wallets side-by-side. See who has the higher accuracy in politics, sports, or crypto markets at a glance."
+			}
+		},
+		"faq": {
+			"title": "Frequently asked questions",
+			"items": {
+				"what": {
+					"question": "What is PolyView?",
+					"answer": "PolyView is a free analytics site for Polymarket. It turns public trading data into readable profiles, a leaderboard and side-by-side comparisons of traders."
+				},
+				"free": {
+					"question": "Is it free? Do I need an account or a wallet?",
+					"answer": "Yes, it's free. You don't need an account, and PolyView never asks you to connect a wallet."
+				},
+				"find": {
+					"question": "How do I find a trader?",
+					"answer": "Paste a wallet address or type a Polymarket username in the search box, then pick the trader from the list. You can also open any trader from the leaderboard."
+				},
+				"winRate": {
+					"question": "How is the win rate calculated?",
+					"answer": "Polymarket doesn't publish a win rate, so PolyView works it out from resolved positions: winning positions divided by winning plus losing ones. Open positions and positions that moved less than $1 are not counted."
+				},
+				"data": {
+					"question": "Where does the data come from?",
+					"answer": "Trader data comes from the public Polymarket APIs, and platform totals such as volume, open interest and revenue come from DefiLlama. All data is public and read-only."
+				},
+				"affiliation": {
+					"question": "Is PolyView part of Polymarket?",
+					"answer": "No. PolyView is an independent project and is not affiliated with Polymarket. Nothing on PolyView is financial advice."
+				}
+			}
+		}
+	},
+	"volume": {
+		"title": "Total Volume",
+		"subtitle": "Daily trading volume across all Polymarket markets",
+		"chartLabel": "Polymarket daily trading volume over time",
+		"periodsLabel": "Volume by period"
+	},
+	"openInterest": {
+		"title": "Open Interest",
+		"subtitle": "Total value of open positions across Polymarket",
+		"chartLabel": "Polymarket open interest over time",
+		"byProduct": "Open interest by product"
+	},
+	"revenue": {
+		"title": "Revenue",
+		"subtitle": "Daily protocol revenue earned by Polymarket",
+		"chartLabel": "Polymarket daily revenue over time",
+		"periodsLabel": "Revenue by period"
+	},
+	"chart": {
+		"change1d": "24h",
+		"rangesLabel": "Time range",
+		"ranges": {
+			"30d": "30D",
+			"90d": "90D",
+			"1y": "1Y",
+			"all": "All"
+		},
+		"source": "Source: DefiLlama",
+		"periods": {
+			"7d": "Last 7 days",
+			"30d": "Last 30 days",
+			"1y": "Last year",
+			"allTime": "All time"
+		}
+	},
+	"leaderboard": {
+		"title": "Trader Leaderboard",
+		"subtitle": "The most profitable traders on Polymarket. Filter by period, metric and category.",
+		"category": "Category",
+		"columns": {
+			"rank": "rank",
+			"username": "username",
+			"pnl": "PnL",
+			"volume": "volume"
+		},
+		"periods": {
+			"all": "all",
+			"day": "day",
+			"week": "week",
+			"month": "month"
+		},
+		"boards": {
+			"pnl": "PnL",
+			"volume": "volume"
+		},
+		"categories": {
+			"overall": "overall",
+			"politics": "politics",
+			"sports": "sports",
+			"esports": "esports",
+			"crypto": "crypto",
+			"finance": "finance",
+			"culture": "culture",
+			"mentions": "mentions",
+			"weather": "weather",
+			"economics": "economics",
+			"tech": "tech"
+		},
+		"periodsLabel": "Time period",
+		"boardsLabel": "Ranking metric"
+	},
+	"profile": {
+		"title": "Trader Profile",
+		"subtitle": "PnL, positions and activity of any Polymarket trader in one place.",
+		"notFound": "Profile not found",
+		"seeOnPolymarket": "See profile on Polymarket",
+		"shareCard": "Share Card",
+		"openPositions": "Open Positions",
+		"recentActivity": "Recent Activity",
+		"stats": {
+			"pnl": "Realized PnL",
+			"totalVolume": "Total volume",
+			"portfolio": "Portfolio value",
+			"rankVolume": "Volume rank",
+			"trades": "Predictions",
+			"bigWin": "Biggest win",
+			"winRate": "Win rate"
+		},
+		"copyAddress": "Copy address",
+		"copied": "Copied!",
+		"verified": "Verified",
+		"joined": "Joined {{date}}",
+		"rank": "#{{rank}} by volume",
+		"views_one": "{{formatted}} view",
+		"views_other": "{{formatted}} views",
+		"tabsLabel": "Trader portfolio",
+		"pnl": {
+			"title": "Profit / Loss",
+			"subtitle": "Realized and unrealized PnL over time",
+			"chartLabel": "Trader profit and loss over time",
+			"tabs": {
+				"1d": "1D",
+				"1w": "1W",
+				"1m": "1M",
+				"all": "All"
+			},
+			"ranges": {
+				"1d": "past day",
+				"1w": "past week",
+				"1m": "past month",
+				"all": "all time"
+			},
+			"stats": {
+				"label": "PnL summary for the selected range",
+				"peak": "Peak",
+				"low": "Low",
+				"maxDrawdown": "Max drawdown"
+			}
+		},
+		"positions": {
+			"empty": "No open positions",
+			"shares": "{{formatted}} shares"
+		},
+		"activity": {
+			"empty": "No recent activity",
+			"types": {
+				"buy": "Buy",
+				"sell": "Sell",
+				"redeem": "Redeem",
+				"split": "Split",
+				"merge": "Merge",
+				"reward": "Reward",
+				"conversion": "Convert"
+			}
+		},
+		"search": {
+			"title": "Find a trader",
+			"subtitle": "Paste a wallet address or search by name to open a trader profile."
+		},
+		"winRecord": "{{wins}} won, {{losses}} lost",
+		"trading": {
+			"title": "Trading Activity",
+			"subtitle": "Daily buy and sell volume",
+			"chartLabel": "Daily buy and sell volume of the trader",
+			"buy": "Buy",
+			"sell": "Sell",
+			"tabs": {
+				"1w": "1W",
+				"1m": "1M",
+				"3m": "3M"
+			},
+			"ranges": {
+				"1w": "traded past week",
+				"1m": "traded past month",
+				"3m": "traded past 3 months"
+			},
+			"stats": {
+				"label": "Trading summary for the selected range",
+				"bought": "Bought",
+				"sold": "Sold",
+				"net": "Net cash flow",
+				"trades": "Trades"
+			},
+			"truncated": "Based on the latest {{count}} trades in this range."
+		}
+	},
+	"compare": {
+		"title": "Compare Traders",
+		"firstTraderPlaceholder": "First trader: name or wallet...",
+		"secondTraderPlaceholder": "Second trader: name or wallet...",
+		"swapTraders": "Swap traders",
+		"topTraders": "Top traders",
+		"pickTwoTraders": "Pick two traders to compare them line by line.",
+		"change": "Change",
+		"changeTrader": "Change {{name}}",
+		"leads": "Leads",
+		"headToHead": "Head to head",
+		"question": "Who's the better trader?",
+		"traderNotFound": "Trader not found",
+		"metric": "Metric",
+		"rows": {
+			"realizedPnl": "All-time PnL",
+			"volume": "Volume",
+			"rankVolume": "Leaderboard rank",
+			"biggestWin": "Biggest win",
+			"trades": "Predictions",
+			"winRate": "Win rate"
+		}
+	},
+	"shareCard": {
+		"eyebrow": "Generate Card",
+		"title": "Share performance",
+		"cardPreview": "Card preview",
+		"headline": "{{username}} traded {{volume}} with a {{winRate}} win rate on Polymarket.",
+		"tweet": "I've traded {{volume}} with a {{winRate}} win rate on Polymarket! #polyview #polymarket",
+		"profitAndLoss": "Profit & Loss",
+		"globalRankByVolume": "Global Rank (by volume)",
+		"topSector": "Top Sector",
+		"selectTheme": "Select theme",
+		"themes": {
+			"Brand": "Brand",
+			"Dark": "Dark",
+			"Light": "Light"
+		},
+		"exportCard": "Export card",
+		"exportError": "Could not export the image. Please try again.",
+		"cardSettings": "Card settings",
+		"download": "Download",
+		"preparing": "Preparing…",
+		"headlineNoWinRate": "{{username}} traded {{volume}} on Polymarket.",
+		"tweetNoWinRate": "I've traded {{volume}} on Polymarket! #polyview #polymarket"
+	},
+	"notFound": {
+		"title": "Page not found",
+		"description": "We're sorry, the page you're looking for doesn't exist or has been moved. Even the best traders miss a signal sometimes. Let's get you back to the dashboard."
+	},
+	"news": {
+		"breakingNews": "Polymarket breaking news",
+		"loading": "Loading breaking news"
+	},
+	"footer": {
+		"copyright": "© {{year}} PolyView independent.",
+		"notAffiliated": "Not affiliated with Polymarket.",
+		"liveData": "Live data from {{source}}",
+		"networkStatus": "Network status: Operational",
+		"terms": "Terms of Service"
+	},
+	"terms": {
+		"title": "Terms of Service",
+		"lastUpdated": "Last updated {{date}}",
+		"englishOnly": "The terms are only available in English."
+	},
+	"errors": {
+		"title": "Something went wrong",
+		"description": "This page couldn't load. Try again, or go back to the home page.",
+		"appDescription": "PolyView ran into an unexpected error. Reload the page to continue.",
+		"section": "This section couldn't load.",
+		"retry": "Try again",
+		"reload": "Reload page"
+	}
+}

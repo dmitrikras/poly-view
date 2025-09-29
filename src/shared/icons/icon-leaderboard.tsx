@@ -1,0 +1,17 @@
+import type { SVGProps } from 'react';
+
+export const IconLeaderboard = (props: SVGProps<SVGSVGElement>) => (
+	<svg
+		width='24'
+		height='24'
+		viewBox='0 0 24 24'
+		fill='none'
+		stroke='#2e5cff'
+		strokeWidth='2'
+		{...props}
+	>
+		<path d='M12 20V10'></path>
+		<path d='M18 20V4'></path>
+		<path d='M6 20v-4'></path>
+	</svg>
+);

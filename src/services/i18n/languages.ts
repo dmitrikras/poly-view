@@ -1,0 +1,11 @@
+export const SUPPORTED_LANGUAGES = [
+	{ code: 'en', label: 'English' },
+	{ code: 'ru', label: 'Русский' },
+	{ code: 'fr', label: 'Français' },
+	{ code: 'zh', label: '中文' },
+	{ code: 'es', label: 'Español' }
+] as const;
+
+export type LanguageCode = (typeof SUPPORTED_LANGUAGES)[number]['code'];
+
+export const DEFAULT_LANGUAGE: LanguageCode = 'en';
